@@ -1,0 +1,73 @@
+{
+  "overall": {
+    "delivered_orders": 96476.0,
+    "late_rate": 0.08112898544715784,
+    "mean_delivery_days": 12.558702304032007,
+    "median_delivery_days": 10.21775462962963,
+    "mean_review": 4.15574454763644
+  },
+  "review_by_lateness": [
+    {
+      "is_late": 0,
+      "mean_review": 4.2939728699755015,
+      "n": 88168
+    },
+    {
+      "is_late": 1,
+      "mean_review": 2.565126598799269,
+      "n": 7662
+    }
+  ],
+  "top_late_states": [
+    {
+      "state": "AL",
+      "orders": 397,
+      "late_rate": 0.23929471032745592
+    },
+    {
+      "state": "MA",
+      "orders": 717,
+      "late_rate": 0.19665271966527198
+    },
+    {
+      "state": "PI",
+      "orders": 476,
+      "late_rate": 0.15966386554621848
+    },
+    {
+      "state": "CE",
+      "orders": 1279,
+      "late_rate": 0.1532447224394058
+    },
+    {
+      "state": "SE",
+      "orders": 335,
+      "late_rate": 0.15223880597014924
+    },
+    {
+      "state": "BA",
+      "orders": 3256,
+      "late_rate": 0.14035626535626536
+    },
+    {
+      "state": "RJ",
+      "orders": 12353,
+      "late_rate": 0.13470412045656927
+    },
+    {
+      "state": "TO",
+      "orders": 274,
+      "late_rate": 0.12773722627737227
+    },
+    {
+      "state": "PA",
+      "orders": 946,
+      "late_rate": 0.12367864693446089
+    },
+    {
+      "state": "ES",
+      "orders": 1995,
+      "late_rate": 0.12230576441102757
+    }
+  ]
+}

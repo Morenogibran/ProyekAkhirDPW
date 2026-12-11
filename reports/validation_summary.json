@@ -1,0 +1,58 @@
+{
+  "customers": {
+    "rows_in": 99441,
+    "rows_valid": 99441,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "orders": {
+    "rows_in": 99441,
+    "rows_valid": 99441,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "order_items": {
+    "rows_in": 112650,
+    "rows_valid": 112650,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "order_payments": {
+    "rows_in": 103886,
+    "rows_valid": 103886,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "order_reviews": {
+    "rows_in": 99224,
+    "rows_valid": 99224,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "products": {
+    "rows_in": 32951,
+    "rows_valid": 32951,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "sellers": {
+    "rows_in": 3095,
+    "rows_valid": 3095,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  },
+  "category_translation": {
+    "rows_in": 71,
+    "rows_valid": 71,
+    "rows_rejected": 0,
+    "reject_ratio": 0.0,
+    "reasons": {}
+  }
+}

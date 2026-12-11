@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+logs/
+
+# Data hasil pipeline (dapat dibuat ulang). data/sample SENGAJA ikut di-commit.
+data/source/
+data/raw/
+data/validated/
+data/quarantine/
+data/clean/
+data/state/
+data/warehouse/
+data/models/

@@ -1,0 +1,82 @@
+[
+  {
+    "check": "dim_customer.customer_key unik",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "dim_seller.seller_key unik",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "dim_product.product_key unik",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "dim_date.date_key unik",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "fact_orders.order_id unik (grain: 1 baris per pesanan)",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "fact_order_items (order_id, order_item_id) unik",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "FK fact_order_items -> dim_customer",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "FK fact_order_items -> dim_seller",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "FK fact_order_items -> dim_product",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "FK fact_order_items -> dim_date",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "FK fact_orders -> dim_customer",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "harga dan ongkir tidak negatif",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "review_score dalam rentang 1-5",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "mart_delivery_features tidak kosong",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "target_is_late biner dan tidak null",
+    "violations": 0,
+    "passed": true
+  },
+  {
+    "check": "mart: estimated_days positif",
+    "violations": 0,
+    "passed": true
+  }
+]

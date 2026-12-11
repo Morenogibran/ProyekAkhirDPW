@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/mrngbrn/final-project/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/mrngbrn/final-project
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10
+collecting ... collected 33 items
+
+tests/unit/test_alerts.py::test_no_webhook_means_log_only PASSED         [  3%]
+tests/unit/test_alerts.py::test_webhook_is_called_when_configured PASSED [  6%]
+tests/unit/test_alerts.py::test_webhook_failure_does_not_raise PASSED    [  9%]
+tests/unit/test_alerts.py::test_failure_message_contains_task_and_error PASSED [ 12%]
+tests/unit/test_ingest.py::test_ingest_is_idempotent PASSED              [ 15%]
+tests/unit/test_ingest.py::test_incremental_loads_only_new_orders PASSED [ 18%]
+tests/unit/test_ingest.py::test_full_refresh_rebuilds_without_duplicates PASSED [ 21%]
+tests/unit/test_ingest.py::test_lineage_columns_present PASSED           [ 24%]
+tests/unit/test_model.py::test_temporal_split_keeps_order PASSED         [ 27%]
+tests/unit/test_model.py::test_train_model_outputs_metrics_and_predictions PASSED [ 30%]
+tests/unit/test_transform.py::test_clean_products_imputes_translates_and_caps PASSED [ 33%]
+tests/unit/test_transform.py::test_clean_orders_drops_impossible_delivery_dates PASSED [ 36%]
+tests/unit/test_transform.py::test_transform_all_logs_cleaning_impact PASSED [ 39%]
+tests/unit/test_transform.py::test_multiple_reviews_per_order_exist_before_cleaning PASSED [ 42%]
+tests/unit/test_transform.py::test_clean_customers_standardised PASSED   [ 45%]
+tests/unit/test_validator.py::test_rejects_range_type_and_duplicates_with_reasons PASSED [ 48%]
+tests/unit/test_validator.py::test_valid_rows_are_cast_to_contract_types PASSED [ 51%]
+tests/unit/test_validator.py::test_required_null_and_invalid_datetime_and_allowed_values PASSED [ 54%]
+tests/unit/test_validator.py::test_missing_contract_column_raises_schema_error PASSED [ 57%]
+tests/unit/test_validator.py::test_validate_all_writes_quarantine_and_summary PASSED [ 60%]
+tests/unit/test_validator.py::test_simulated_failure_exceeds_threshold PASSED [ 63%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[customers] PASSED [ 66%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[orders] PASSED [ 69%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[order_items] PASSED [ 72%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[order_payments] PASSED [ 75%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[order_reviews] PASSED [ 78%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[products] PASSED [ 81%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[sellers] PASSED [ 84%]
+tests/data_quality/test_sample_contracts.py::test_sample_meets_contract[category_translation] PASSED [ 87%]
+tests/data_quality/test_warehouse_dq.py::test_all_warehouse_checks_pass PASSED [ 90%]
+tests/data_quality/test_warehouse_dq.py::test_late_flag_matches_dates PASSED [ 93%]
+tests/data_quality/test_warehouse_dq.py::test_fact_row_counts_follow_cleaned_staging PASSED [ 96%]
+tests/data_quality/test_warehouse_dq.py::test_checks_detect_corruption PASSED [100%]
+
+============================== 33 passed in 9.11s ==============================
