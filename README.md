@@ -77,3 +77,4 @@ Isi setelah menjalankan pada data asli (sumber: `reports/model_metrics.json`, `r
 ## CI/CD
 Push/PR -> GitHub Actions (`ruff`, `pytest`, test DAG) -> build image -> push ke GHCR pada `main`.
 Deploy: `git pull && docker compose up -d --build`. Tidak ada secret di repo; gunakan `.env` (di-ignore).
+
